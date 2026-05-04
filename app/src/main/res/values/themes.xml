@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Main App Theme (no ActionBar since we use custom headers) -->
+    <style name="Theme.AIStudyBuddy" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color (used for status bar, etc.) -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primaryDark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Status bar color -->
+        <item name="android:statusBarColor" tools:targetApi="l">@color/primaryDark</item>
+    </style>
+
+    <!-- Dialog Theme for ReminderPopupActivity -->
+    <!-- This makes the Activity appear as a floating dialog overlay -->
+    <style name="Theme.AIStudyBuddy.Dialog" parent="Theme.MaterialComponents.DayNight.Dialog">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="android:windowMinWidthMajor">80%</item>
+        <item name="android:windowMinWidthMinor">80%</item>
+        <!-- No title bar in the dialog -->
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>

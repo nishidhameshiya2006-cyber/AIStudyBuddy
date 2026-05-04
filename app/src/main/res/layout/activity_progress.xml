@@ -1,0 +1,41 @@
+<!--  activity_progress.xml  -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F5F5F5">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <!--  Header  -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#C62828" android:padding="20dp" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📊 Progress Tracker" android:textSize="22sp" android:textColor="#FFFFFF" android:textStyle="bold"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="See how far you've come!" android:textSize="13sp" android:textColor="#FFCDD2"/>
+        </LinearLayout>
+        <!--  Overall Progress Card  -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#C62828" android:padding="20dp" android:gravity="center">
+            <TextView android:id="@+id/textViewOverall" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Overall Progress: 0%" android:textSize="20sp" android:textColor="#FFFFFF" android:textStyle="bold"/>
+        </LinearLayout>
+        <!--  Progress Cards  -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+            <!--  Tasks Progress Card  -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@android:color/white" android:padding="20dp" android:elevation="2dp" android:layout_marginBottom="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="📝 Tasks Completed" android:textSize="15sp" android:textStyle="bold" android:textColor="#424242"/>
+                    <TextView android:id="@+id/textViewTasksPercent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0%" android:textSize="15sp" android:textStyle="bold" android:textColor="#1976D2"/>
+                </LinearLayout>
+                <ProgressBar android:id="@+id/progressBarTasks" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="12dp" android:max="100" android:progress="0" android:progressTint="#1976D2"/>
+            </LinearLayout>
+            <!--  Exams Progress Card  -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@android:color/white" android:padding="20dp" android:elevation="2dp" android:layout_marginBottom="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="📅 Exams Prepared" android:textSize="15sp" android:textStyle="bold" android:textColor="#424242"/>
+                    <TextView android:id="@+id/textViewExamsPercent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0%" android:textSize="15sp" android:textStyle="bold" android:textColor="#7B1FA2"/>
+                </LinearLayout>
+                <ProgressBar android:id="@+id/progressBarExams" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="12dp" android:max="100" android:progress="0" android:progressTint="#7B1FA2"/>
+            </LinearLayout>
+            <!--  Study Hours Progress Card  -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@android:color/white" android:padding="20dp" android:elevation="2dp" android:layout_marginBottom="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="📚 Study Hours" android:textSize="15sp" android:textStyle="bold" android:textColor="#424242"/>
+                    <TextView android:id="@+id/textViewStudyPercent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0%" android:textSize="15sp" android:textStyle="bold" android:textColor="#388E3C"/>
+                </LinearLayout>
+                <ProgressBar android:id="@+id/progressBarStudy" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="12dp" android:max="100" android:progress="0" android:progressTint="#388E3C"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

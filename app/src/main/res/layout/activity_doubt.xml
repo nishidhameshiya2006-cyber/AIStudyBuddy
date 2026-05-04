@@ -1,0 +1,21 @@
+<!--  activity_doubt.xml  -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F5F5F5">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <!--  Header  -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#00838F" android:padding="20dp" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="❓ Ask a Doubt" android:textSize="22sp" android:textColor="#FFFFFF" android:textStyle="bold"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="No question is too small!" android:textSize="13sp" android:textColor="#B2EBF2"/>
+        </LinearLayout>
+        <!--  Input Card  -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@android:color/white" android:padding="20dp" android:elevation="2dp" android:layout_margin="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="What's your doubt?" android:textSize="16sp" android:textStyle="bold" android:textColor="#004D40" android:layout_marginBottom="8dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Type your question below and we'll help you:" android:textSize="13sp" android:textColor="#616161" android:layout_marginBottom="12dp"/>
+            <!--  Doubt Input  -->
+            <EditText android:id="@+id/editTextDoubt" android:layout_width="match_parent" android:layout_height="120dp" android:hint="e.g. How does photosynthesis work?" android:inputType="textMultiLine" android:gravity="top" android:padding="12dp" android:background="@drawable/bg_input" android:layout_marginBottom="16dp"/>
+            <!--  Ask Button  -->
+            <Button android:id="@+id/buttonAsk" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="🔍 ASK NOW" android:textColor="#FFFFFF" android:textStyle="bold" android:backgroundTint="#00838F" android:padding="12dp"/>
+        </LinearLayout>
+        <!--  Answer Display  -->
+        <TextView android:id="@+id/textViewAnswer" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@android:color/white" android:padding="20dp" android:textSize="15sp" android:textColor="#212121" android:lineSpacingExtra="6dp" android:layout_margin="16dp" android:elevation="2dp" android:visibility="gone"/>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bg_user_message.xml -->
+<!-- Blue rounded rectangle bubble for user messages in chat -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Blue fill for user messages -->
+    <solid android:color="#1976D2" />
+
+    <!-- Rounded corners (more on one side for chat bubble effect) -->
+    <corners
+        android:topLeftRadius="16dp"
+        android:topRightRadius="4dp"
+        android:bottomLeftRadius="16dp"
+        android:bottomRightRadius="16dp" />
+
+</shape>

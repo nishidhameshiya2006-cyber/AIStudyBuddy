@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Blue -->
+    <color name="primary">#1565C0</color>
+    <color name="primaryDark">#0D47A1</color>
+    <color name="primaryLight">#1976D2</color>
+
+    <!-- Accent / Orange -->
+    <color name="accent">#F57C00</color>
+
+    <!-- Neutral Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+    <color name="textHint">#BDBDBD</color>
+
+    <!-- Feature Colors -->
+    <color name="colorTasks">#1976D2</color>
+    <color name="colorExams">#7B1FA2</color>
+    <color name="colorStudyPlan">#388E3C</color>
+    <color name="colorChat">#F57C00</color>
+    <color name="colorProgress">#C62828</color>
+    <color name="colorDoubts">#00838F</color>
+    <color name="colorReminder">#5D4037</color>
+
+    <!-- Material Design Colors -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+</resources>
